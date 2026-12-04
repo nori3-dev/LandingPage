@@ -185,6 +185,11 @@
   }
   .app-body p{font-size:.88rem;color:var(--ink-soft)}
   .app-links{display:flex;flex-direction:column;gap:4px}
+  .app-bar.app-bar-with-intro{flex-wrap:wrap;gap:10px}
+  .app-title-group{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .app-intro-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:9px 15px;border:2px solid var(--yellow);border-radius:8px;background:var(--yellow);color:var(--green-deep);font-size:.8rem;font-weight:700;line-height:1.4;text-decoration:none;transition:background .2s,transform .2s}
+  .app-intro-link:hover{background:#ffe58a;transform:translateY(-1px)}
+  .app-intro-link:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
   .app-links a{
     display:flex;align-items:center;gap:6px;min-width:0;
     font-size:.82rem;color:var(--ink-soft);text-decoration:none;
@@ -387,7 +392,7 @@
         </article>
 
         <article class="app" id="4">
-          <div class="app-bar"><span class="name">IconGrid</span><span class="trial-flag soon">試用版 準備中</span></div>
+          <div class="app-bar app-bar-with-intro"><div class="app-title-group"><span class="name">IconGrid</span><a class="app-intro-link" href="icongrid/index.html" aria-label="IconGridの紹介ページを見る">紹介ページ <span aria-hidden="true">→</span></a></div><span class="trial-flag soon">試用版 準備中</span></div>
           <div class="app-body">
             <h3>デスクトップのアイコンを、グループ枠で仕分け</h3>
             <p>フォルダを作らずに、アイコンをカテゴリごとに整理。枠の名前・色・位置は自由自在。「削除はしたくないけど整理したい」に応えます。</p>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>IconGrid｜デスクトップに、アイコンの居場所を。</title>
+  <meta name="description" content="Windowsのデスクトップに色付きの枠を置いて、アイコンを用途別に整理。IconGridの使い方を、動くデモと実際の画面で紹介します。">
+  <meta name="theme-color" content="#f4f5ee">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="nav"><a class="brand" href="#top"><img src="assets/icon.png" width="30" height="30" alt="">IconGrid<span>for Windows</span></a><nav aria-label="メイン"><a href="#experience">使ってみる</a><a href="#features">できること</a><a class="nav-buy buy" data-position="nav" href="https://nori33.booth.pm/items/6572311">BOOTHで購入 ↗</a></nav></header>
+  <main id="top">
+    <section class="hero wrap">
+      <div class="eyebrow"><span class="status-dot"></span> A LITTLE ORDER. A CLEARER DESKTOP.</div>
+      <h1>デスクトップに、<br>アイコンの<span class="highlight">居場所</span>を。</h1>
+      <p class="lead">仕事も、趣味も、とりあえずのファイルも。<br>色付きの枠で区切れば、いつものデスクトップが見渡せる。</p>
+      <div class="actions"><a class="button dark buy" data-position="hero" href="https://nori33.booth.pm/items/6572311">IconGridを購入 <span>¥300 ↗</span></a><a class="text-link" href="#experience">動くデモを試す <span>↓</span></a></div>
+      <p class="micro">Windows用アプリ · 買い切り · アイコンはそのまま</p>
+      <div class="hero-visual" id="experience">
+        <div class="demo-heading"><div><span class="eyebrow">BEFORE / AFTER</span><h2>いつものデスクトップ、枠でどう変わる？</h2><p>ボタンを押して、整理前と整理後を見比べてください。</p></div><div class="segmented" role="group" aria-label="デスクトップの整理前後を切り替え"><button id="before" aria-pressed="true" aria-controls="desktop"><small>BEFORE</small>枠をつける前</button><button id="after" aria-pressed="false" aria-controls="desktop"><small>AFTER</small>枠をつけたら <span>↗</span></button></div></div>
+        <div class="window-bar"><span class="window-dots"><i></i><i></i><i></i></span><span>Windows デスクトップ</span><span class="window-label">操作イメージ</span></div>
+        <div class="desktop" id="desktop" data-theme="pastel">
+          <div class="frame work"><span>仕事</span><b></b></div><div class="frame reference"><span>資料</span><b></b></div><div class="frame personal"><span>じぶん時間</span><b></b></div>
+          <div class="desktop-icon" style="--x:8%;--y:23%;--dx:12%;--dy:26%"><i class="folder"></i><span>進行中の案件</span></div>
+          <div class="desktop-icon" style="--x:23%;--y:60%;--dx:26%;--dy:26%"><i class="paper"></i><span>打ち合わせメモ</span></div>
+          <div class="desktop-icon" style="--x:54%;--y:16%;--dx:12%;--dy:58%"><i class="sheet"></i><span>売上まとめ.csv</span></div>
+          <div class="desktop-icon" style="--x:40%;--y:52%;--dx:44%;--dy:26%"><i class="folder"></i><span>参考資料</span></div>
+          <div class="desktop-icon" style="--x:74%;--y:51%;--dx:58%;--dy:26%"><i class="paper"></i><span>読んでおきたい</span></div>
+          <div class="desktop-icon" style="--x:65%;--y:66%;--dx:44%;--dy:58%"><i class="paper"></i><span>アイデア.txt</span></div>
+          <div class="desktop-icon" style="--x:86%;--y:17%;--dx:77%;--dy:26%"><i class="folder"></i><span>お気に入り</span></div>
+          <div class="desktop-icon" style="--x:11%;--y:72%;--dx:89%;--dy:26%"><i class="music">♪</i><span>プレイリスト</span></div>
+          <div class="desktop-icon" style="--x:38%;--y:17%;--dx:77%;--dy:58%"><i class="folder"></i><span>写真</span></div>
+          <div class="taskbar" aria-hidden="true"><span>⊞</span><span>⌕</span><span>▰</span><small>自分らしい、いつもの場所。</small></div>
+        </div>
+        <div class="demo-appearance" aria-label="デモの見た目を変更">
+          <div class="appearance-title"><strong>枠の色と質感を試す</strong><span>選ぶと、すぐ上のデスクトップに反映されます</span></div>
+          <div class="appearance-controls"><div class="palette" role="group" aria-label="デモの配色"><button data-palette="simple" aria-pressed="false" aria-controls="desktop"><span class="swatch simple"></span>シンプル</button><button data-palette="pastel" aria-pressed="true" aria-controls="desktop"><span class="swatch pastel"></span>パステル</button><button data-palette="dark" aria-pressed="false" aria-controls="desktop"><span class="swatch dark-swatch"></span>ダーク</button></div><label class="switch-label"><input type="checkbox" id="board" aria-controls="desktop"><span class="switch"></span>半透明ボードを表示</label></div>
+        </div>
+        <div class="demo-toolbar"><span class="demo-hint" aria-live="polite" id="demo-status">整理前：アイコンがデスクトップに点在しています</span></div>
+      </div>
+      <p class="demo-note">このデモは整理前後のイメージです。実際のアプリに自動分類・自動整列の機能はありません。アイコンは自分でドラッグして並べます。</p>
+      <a class="scroll-note" href="#idea">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="idea wrap reveal" id="idea"><div class="section-marker">01 / A PLACE TO START</div><div class="idea-grid"><h2>消さなくていい。<br>しまい込まなくていい。<br><span>区切るだけで、見えてくる。</span></h2><div><p>すぐ使うから、デスクトップに置いておきたい。<br>でも、増えるほど見つけにくくなる。</p><p>IconGridは、アイコンの後ろに色付きの枠を置くアプリです。「仕事」「資料」「趣味」と名前をつけて、自分に分かるまとまりをつくれます。</p><p class="underlined">ファイルの場所は変えずに、見た目を整理。</p></div></div></section>
+
+    <section class="features wrap" id="features"><div class="section-marker reveal">02 / YOUR DESKTOP, YOUR RULES</div><div class="section-title reveal"><h2>ちょうどいい整理を、<br>自分のかたちに。</h2><p>色も、大きさも、名前も。<br>いつもの壁紙に、そっとなじむ枠を。</p></div>
+      <div class="feature-grid"><article class="feature wide reveal"><div class="feature-copy"><span class="card-number">01</span><h3>用途ごとに、名前をつける。</h3><p>最大10個の枠を、好きな位置・サイズに。「今日の仕事」や「あとで読む」など、あなたの分け方で。</p></div><div class="mini-groups" aria-hidden="true"><div>今日の仕事<span>▰　▤　▤</span></div><div>あとで読む<span>▤　▤</span></div><div>お気に入り<span>▰　♫</span></div></div></article>
+      <article class="feature color-card reveal"><span class="card-number">02</span><h3>壁紙に合う、色と質感。</h3><p>「シンプル」「パステル」「ダーク」の配色テンプレートで、すべての枠の色をまとめて変更。枠ごとの色・太さ・不透明度も調整できます。</p><div class="color-preview" aria-hidden="true"><div>シンプル<span class="swatch simple"></span></div><div>パステル<span class="swatch pastel"></span></div><div>ダーク<span class="swatch dark-swatch"></span></div></div><p>枠線だけですっきり見せたり、半透明ボードでまとまりを強調したり。壁紙に合わせた見た目を選べます。</p><a class="appearance-link" href="#experience">最初のデモで色と質感を試す ↑</a></article>
+      <article class="feature reveal"><span class="card-number">03</span><div class="key-art" aria-hidden="true"><kbd>Ctrl</kbd><span>＋</span><span class="mouse-shape"></span></div><h3>枠の操作は、Ctrlと一緒に。</h3><p>Ctrl＋ドラッグで枠を移動・サイズ変更。Ctrlを押していないときは、いつもどおりアイコンを操作できます。</p><p class="small">枠を動かしても、中のアイコンは一緒に動きません。</p></article>
+      <article class="feature reveal"><span class="card-number">04</span><div class="grid-art" aria-hidden="true"><span></span></div><h3>アイコンの並びに、ぴたっと。</h3><p>枠の移動・サイズ変更を、デスクトップのアイコングリッドに吸着。境界がそろうと、見た目もすっきり。</p><p class="small">Windowsの「アイコンを等間隔に整列」と、アプリの吸着設定をオンにして使用します。</p></article></div>
+    </section>
+
+    <section class="real-section"><div class="wrap"><div class="section-marker reveal">03 / SEE THE REAL THING</div><div class="section-title reveal"><h2>いつものデスクトップに、<br>こんなふうに。</h2><p>実際のアプリ画面でご紹介。</p></div><figure class="real-screen reveal"><img src="assets/desktop-frames.png" width="900" height="300" loading="lazy" alt="Windowsのデスクトップ上で、仕事・資料・ツールの3つの色付き枠にアイコンを並べたIconGridの実際の画面"><figcaption>IconGridの実際の画面：アイコンはデスクトップに置いたまま。</figcaption></figure><div class="setup-grid reveal"><div><span class="eyebrow">SMALL SETTINGS, BIG DIFFERENCE.</span><h3>細かな調整も、<br>ひとつの設定画面で。</h3><p>タイトル、色、枠線の太さ、不透明度を枠ごとに調整。配色テンプレートや半透明ボード、Windows起動時の自動起動も選べます。</p></div><img src="assets/settings-window.png" loading="lazy" alt="IconGridの設定画面。枠ごとのタイトルや色、表示設定を調整できます。"></div></div></section>
+
+    <section class="steps wrap reveal"><div class="section-marker">04 / THREE SMALL STEPS</div><h2>使いはじめは、シンプル。</h2><ol><li><span>01</span><h3>枠をつくる</h3><p>アプリを起動し、設定画面で必要な枠を追加します。</p></li><li><span>02</span><h3>名前と色を決める</h3><p>用途に合わせて設定。Ctrl＋ドラッグで位置や大きさを調整します。</p></li><li><span>03</span><h3>アイコンを並べる</h3><p>Windowsでいつも操作するように、アイコンを枠の中へドラッグします。</p></li></ol></section>
+
+    <section class="faq wrap reveal" id="faq"><div><div class="section-marker">05 / GOOD TO KNOW</div><h2>購入前に、<br>気になること。</h2></div><div class="questions"><details><summary>アイコンを自動で分類・移動できますか？</summary><p>IconGridが表示・移動するのは枠です。アイコンの自動分類は行いません。アイコンはご自身でドラッグして並べてください。枠の移動にアイコンは追従しません。</p></details><details><summary>フォルダやファイルは移動されますか？</summary><p>IconGridはファイルを別のフォルダに移動しません。デスクトップ上のアイコンの背後に枠を表示し、見た目でグループ分けします。</p></details><details><summary>動作環境とインストール時の注意は？</summary><p>Windows用のアプリです。.NET Framework 4.8が必要です。BOOTH配布版は管理者権限がなくてもインストールできます。未署名のため、Windows SmartScreenの警告が表示される場合があります。詳しい条件はBOOTHの商品説明をご確認ください。</p></details><details><summary>枠はいくつ作れますか？ モニターをまたいで使えますか？</summary><p>枠は1〜10個まで作成できます。マルチモニターに対応し、モニターをまたいで配置できます。</p></details><details><summary>半透明ボード表示に制約はありますか？</summary><p>Windowsの環境によっては、ボードがアイコンの手前に表示される場合があります。その場合もアイコンの操作は行えます。</p></details></div></section>
+
+    <section class="closing wrap reveal"><div class="closing-grid" aria-hidden="true"><span>WORK</span><span>IDEAS</span><span>LIFE</span></div><div class="eyebrow">MAKE ROOM FOR WHAT MATTERS.</div><h2>探す時間を、<br>やりたいことの時間に。</h2><p>まずは、いつものデスクトップに枠をひとつ。</p><a class="button dark buy" data-position="footer" href="https://nori33.booth.pm/items/6572311">BOOTHでIconGridを購入 <span>¥300 ↗</span></a><p class="micro">買い切り · 動作環境・最新の価格は商品ページでご確認ください</p></section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="#top"><img src="assets/icon.png" width="24" height="24" alt="">IconGrid</a><span>個人開発の、小さな整理道具。</span><a href="../index.html#4">nori3 apps 一覧へ ↗</a></footer>
+</body>
+</html>
