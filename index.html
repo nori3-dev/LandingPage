@@ -15,7 +15,16 @@
 <link rel="icon" href="favicon.ico?v=2" sizes="16x16 32x32 48x48 64x64 256x256">
 <link rel="icon" type="image/png" href="favicon.png?v=2" sizes="512x512">
 <title>nori3 apps ─ Windowsを、ちょっと快適に。個人開発ユーティリティ集</title>
-<meta name="description" content="Windowsを快適にする個人開発アプリ集。デスクトップ整理・高速化・右クリックメニュー編集・リマインダーなど。試用版を無料ダウンロードできます。">
+<meta name="description" content="Windows向けの個人開発アプリ集。デスクトップ整理、スタートアップ管理、レジストリの高速化設定、RAMディスク、右クリックメニュー編集、予定の常駐表示など。一部のアプリは5日間の無料試用版をダウンロードできます。">
+<link rel="canonical" href="https://nori3-dev.github.io/LandingPage/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="nori3 apps">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="nori3 apps ─ Windowsを、ちょっと快適に。個人開発ユーティリティ集">
+<meta property="og:description" content="Windows向けの個人開発アプリ集。デスクトップ整理、高速化、右クリックメニュー編集、予定の常駐表示など。">
+<meta property="og:url" content="https://nori3-dev.github.io/LandingPage/">
+<meta property="og:image" content="https://nori3-dev.github.io/LandingPage/favicon.png">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
@@ -171,6 +180,7 @@
     background:var(--green);padding:10px 18px;
   }
   .app-bar .name{
+    margin:0;
     font-family:'M PLUS Rounded 1c',sans-serif;font-weight:800;font-size:1rem;color:#fff;
   }
   .app-bar .trial-flag{
@@ -227,6 +237,7 @@
   }
   .manual:hover{background:#E3F0DC;border-color:var(--green)}
   .manual:disabled{background:#F3F4F2;color:var(--ink-soft);border-color:#D2D8D0;cursor:default}
+  .app-actions .store{grid-column:1 / -1}
 
   /* ── press ──────────────────────────── */
   .press{
@@ -313,7 +324,7 @@
       <div class="apps">
 
         <article class="app" id="11">
-          <div class="app-bar"><span class="name">StartupTune</span><span class="trial-flag">試用版あり</span></div>
+          <div class="app-bar"><h3 class="name">StartupTune</h3><span class="trial-flag">試用版あり</span></div>
           <div class="app-body">
             <h3>Windowsの自動起動を整理し、起動時間の変化を確認</h3>
             <p>スタートアップアプリ・サービス・タスクなどをまとめて確認・設定。遅延起動でログオン直後の一斉起動を分散し、起動時間のグラフや変更前後の比較で効果を確認できます。設定の保存・復元にも対応。</p>
@@ -331,7 +342,7 @@
         </article>
 
         <article class="app" id="1">
-          <div class="app-bar"><span class="name">WinTrim</span><span class="trial-flag soon">試用版 準備中</span></div>
+          <div class="app-bar"><h3 class="name">WinTrim</h3><span class="trial-flag soon">試用版 準備中</span></div>
           <div class="app-body">
             <h3>レジストリの高速化設定を、トグル一つで安全に</h3>
             <p>Windowsを軽くするレジストリ設定をGUIでON/OFF。バックアップは自動取得、復元も日付を選ぶだけ。レジストリエディタが不安な方のためのアプリです。</p>
@@ -346,7 +357,7 @@
         </article>
 
         <article class="app" id="2">
-          <div class="app-bar"><span class="name">RAMDash</span><span class="trial-flag">試用版あり</span></div>
+          <div class="app-bar"><h3 class="name">RAMDash</h3><span class="trial-flag">試用版あり</span></div>
           <div class="app-body">
             <h3>空きRAMをディスク化して、キャッシュを丸ごと退避</h3>
             <p>ブラウザやアプリのキャッシュを高速なRAMディスクへ。SSDの書き込みも減らせる常駐アプリです。WinTrimと組み合わせれば高速化はほぼ完成。</p>
@@ -374,7 +385,7 @@
       <div class="apps">
 
         <article class="app" id="3">
-          <div class="app-bar"><span class="name">OmniDock</span><span class="trial-flag">試用版あり</span></div>
+          <div class="app-bar"><h3 class="name">OmniDock</h3><span class="trial-flag">試用版あり</span></div>
           <div class="app-body">
             <h3>画面端に潜む、"何でもできる"サイドバーランチャー</h3>
             <p>マウスを画面端に寄せるだけで展開。アプリ・ファイル・URLのグループ起動、クリップボード履歴、ファイル一時置き場、Web検索、システムモニターまで1本に。</p>
@@ -392,7 +403,7 @@
         </article>
 
         <article class="app" id="4">
-          <div class="app-bar app-bar-with-intro"><div class="app-title-group"><span class="name">IconGrid</span><a class="app-intro-link" href="icongrid/index.html" aria-label="IconGridの紹介ページを見る">紹介ページ <span aria-hidden="true">→</span></a></div><span class="trial-flag soon">試用版 準備中</span></div>
+          <div class="app-bar app-bar-with-intro"><div class="app-title-group"><h3 class="name">IconGrid</h3><a class="app-intro-link" href="icongrid/index.html" aria-label="IconGridの紹介ページを見る">紹介ページ <span aria-hidden="true">→</span></a></div><span class="trial-flag">Storeで体験版あり</span></div>
           <div class="app-body">
             <h3>デスクトップのアイコンを、グループ枠で仕分け</h3>
             <p>フォルダを作らずに、アイコンをカテゴリごとに整理。枠の名前・色・位置は自由自在。「削除はしたくないけど整理したい」に応えます。</p>
@@ -402,15 +413,16 @@
               <a href="https://zenn.dev/da39nbv3/articles/icongrid-desktop-organizer" target="_blank" rel="noopener"><span class="src">Zenn</span><span class="title">Windowsのデスクトップアイコンを色付きの枠でグループ分けする整理アプリを作った</span></a>
             </div>
             <div class="app-actions">
-              <a class="dl pending" href="#" aria-disabled="true">試用版 準備中<span class="sub">近日公開</span></a>
+              <a class="dl pending" href="#" aria-disabled="true">ダウンロード試用版 準備中<span class="sub">近日公開</span></a>
               <a class="buy" href="https://nori33.booth.pm/items/6572311?utm_source=trial-site&amp;utm_medium=referral&amp;utm_campaign=icongrid&amp;utm_content=card-buy" target="_blank" rel="noopener">製品版を購入<span class="sub">BOOTH ─ ¥300</span></a>
               <a class="manual" href="manual/IconGrid-0.6.0.pdf" target="_blank" rel="noopener">取扱説明書<span class="sub">PDF ─ 別タブで開く</span></a>
+              <a class="manual store" href="https://apps.microsoft.com/detail/9N640SDCTVST?cid=landingpage" target="_blank" rel="noopener">Microsoft Storeで見る<span class="sub">¥300 ─ Store版は無料体験版あり</span></a>
             </div>
           </div>
         </article>
 
         <article class="app" id="12">
-          <div class="app-bar"><span class="name">仮置きShelf</span><span class="trial-flag soon">BOOTHにて公開中</span></div>
+          <div class="app-bar"><h3 class="name">仮置きShelf</h3><span class="trial-flag soon">BOOTH・Storeで公開中</span></div>
           <div class="app-body">
             <h3>ファイルを画面端の棚に、ひとまず仮置き</h3>
             <p>エクスプローラーでファイルをドラッグし始めると、画面端に棚が現れます。置いてから送り先を開き、棚から取り出すだけ。文章・画像・URLも置けます。</p>
@@ -421,6 +433,7 @@
             <div class="app-actions">
               <a class="buy" href="https://nori33.booth.pm/items/9001067?utm_source=trial-site&amp;utm_medium=referral&amp;utm_campaign=kariokishelf&amp;utm_content=card-buy" target="_blank" rel="noopener">ショップで見る<span class="sub">BOOTH ─ ¥300</span></a>
               <a class="manual" href="manual/KariokiShelf-0.1.29.pdf" target="_blank" rel="noopener">取扱説明書<span class="sub">PDF ─ 別タブで開く</span></a>
+              <a class="manual store" href="https://apps.microsoft.com/detail/9P4TQBBHD019?cid=landingpage" target="_blank" rel="noopener">Microsoft Storeで見る<span class="sub">¥300 ─ Store版は無料体験版あり</span></a>
             </div>
           </div>
         </article>
@@ -437,7 +450,7 @@
       <div class="apps">
 
         <article class="app" id="10">
-          <div class="app-bar"><span class="name">CtrlScope</span><span class="trial-flag">試用版あり</span></div>
+          <div class="app-bar"><h3 class="name">CtrlScope</h3><span class="trial-flag">試用版あり</span></div>
           <div class="app-body">
             <h3>カーソルの先に、覗き窓と拡大鏡</h3>
             <p>全画面の動画やゲーム、集中したい作業ウィンドウ、たくさんのウィンドウを開いている時——それを閉じたり最小化したりせずに、デスクトップのアイコンを操作できます</p>
@@ -454,7 +467,7 @@
         </article>
 
         <article class="app" id="5">
-          <div class="app-bar"><span class="name">scheduleReminders</span><span class="trial-flag">試用版あり</span></div>
+          <div class="app-bar"><h3 class="name">scheduleReminders</h3><span class="trial-flag">試用版あり</span></div>
           <div class="app-body">
             <h3>OutlookとGoogleカレンダーの予定を、デスクトップに常駐表示</h3>
             <p>iCal形式のURLを2つまで登録でき、仕事用・個人用をまとめて一覧。予定が迫ると色と点滅、アニメーションでお知らせ。会議のすっぽかしがなくなります。</p>
@@ -468,12 +481,13 @@
               <a class="dl" href="downloads/ScheduleReminders-Setup-0.2.13-Trial.zip" download>試用版をダウンロード<span class="sub">無料 ─ 5日間 ─ ZIP</span></a>
               <a class="buy" href="https://nori33.booth.pm/items/6989854?utm_source=trial-site&amp;utm_medium=referral&amp;utm_campaign=schedulereminders&amp;utm_content=card-buy" target="_blank" rel="noopener">製品版を購入<span class="sub">BOOTH ─ ¥300</span></a>
               <a class="manual" href="manual/ScheduleReminders-0.2.13.pdf" target="_blank" rel="noopener">取扱説明書<span class="sub">PDF ─ 別タブで開く</span></a>
+              <a class="manual store" href="https://apps.microsoft.com/detail/9P86Z122RCB0?cid=landingpage" target="_blank" rel="noopener">Microsoft Storeで見る<span class="sub">¥300 ─ Store版は無料体験版あり</span></a>
             </div>
           </div>
         </article>
 
         <article class="app" id="6">
-          <div class="app-bar"><span class="name">customMenu</span><span class="trial-flag">試用版あり</span></div>
+          <div class="app-bar"><h3 class="name">customMenu</h3><span class="trial-flag">試用版あり</span></div>
           <div class="app-body">
             <h3>右クリックメニューを、自分仕様にカスタマイズ</h3>
             <p>よく使うURLやアプリをデスクトップの右クリックに追加。不要な標準項目の非表示も。Windows 11で使いにくくなったメニューを、自分の道具に変えます。</p>
@@ -491,7 +505,7 @@
         </article>
 
         <article class="app" id="7">
-          <div class="app-bar"><span class="name">タスクサーチ</span><span class="trial-flag soon">試用版 準備中</span></div>
+          <div class="app-bar"><h3 class="name">タスクサーチ</h3><span class="trial-flag soon">試用版 準備中</span></div>
           <div class="app-body">
             <h3>タスクスケジューラの全タスクを、一覧で確認・絞り込み</h3>
             <p>Windowsに登録されたタスクを、フォルダの階層に関係なく一覧表示。状態などの条件で絞り込み、有効化・無効化・実行・終了をまとめて操作できます。起動には管理者権限が必要です。</p>
@@ -508,7 +522,7 @@
         </article>
 
         <article class="app" id="8">
-          <div class="app-bar"><span class="name">LINEスタンプ作成ツール</span><span class="trial-flag soon">BOOTHにて公開中</span></div>
+          <div class="app-bar"><h3 class="name">LINEスタンプ作成ツール</h3><span class="trial-flag soon">BOOTHにて公開中</span></div>
           <div class="app-body">
             <h3>画像から、LINEスタンプを一括生成</h3>
             <p>切り出し・リサイズを自動化し、画像からLINEスタンプ用の素材をまとめて作成できるツールです。</p>
@@ -524,7 +538,7 @@
         </article>
 
         <article class="app" id="9">
-          <div class="app-bar"><span class="name">MacroPad</span><span class="trial-flag soon">BOOTHにて公開中</span></div>
+          <div class="app-bar"><h3 class="name">MacroPad</h3><span class="trial-flag soon">BOOTHにて公開中</span></div>
           <div class="app-body">
             <h3>Android用の、プログラマブルキーボード</h3>
             <p>キー配置や機能を自由にカスタマイズできる、Android向けのプログラマブルキーボードアプリです。</p>
@@ -563,7 +577,7 @@
 <footer>
   <div class="wrap">
     <div class="foot">
-      <div>© nori33 ─ Windows desktop utilities<br>試用版の利用期間は全アプリ共通で5日間です。試用版はアプリ起動時に認証のためインターネットに接続し、起動時に利用期限が表示されます（通常版ではインターネット接続は行わず、期限の表示もありません）。</div>
+      <div>© nori33 ─ Windows desktop utilities<br>このページからダウンロードする試用版の利用期間は、全アプリ共通で5日間です。試用版はアプリ起動時に認証のためインターネットに接続し、起動時に利用期限が表示されます（通常版ではインターネット接続は行わず、期限の表示もありません）。Microsoft Store版の無料体験版は、期間や条件が異なる場合があります。Storeの各アプリのページでご確認ください。</div>
       <div class="links">
         <a href="https://nori33.booth.pm/?utm_source=trial-site&amp;utm_medium=referral&amp;utm_campaign=shop&amp;utm_content=footer-shop" target="_blank" rel="noopener">BOOTH</a>
         <a href="https://zenn.dev/da39nbv3" target="_blank" rel="noopener">Zenn</a>
@@ -577,7 +591,7 @@
         <li>すべてのアプリは現状有姿（AS-IS）で提供し、動作の完全性・データの損失等について保証はいたしかねます。自己責任でご利用ください。</li>
         <li>製品版・試用版を問わず、再配布・転売・ライセンスの譲渡はご遠慮ください。</li>
         <li>ご購入後の返金は原則として承っておりません。不具合等でお困りの場合は下記窓口までご連絡ください。</li>
-        <li>試用版は起動のたびに利用期限確認のためインターネット通信（認証）を行います。通常版はこの通信を行いません。</li>
+        <li>このページからダウンロードする試用版は、起動のたびに利用期限確認のためインターネット通信（認証）を行います。通常版はこの通信を行いません。</li>
         <li>サポート・お問い合わせ: X <a href="https://x.com/nori91407752" target="_blank" rel="noopener">nori3</a> のDM、またはBOOTHのメッセージ機能</li>
       </ul>
     </div>
